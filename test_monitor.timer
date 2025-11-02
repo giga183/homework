@@ -1,0 +1,11 @@
+[Unit]
+Description=Test process monitor runs once a minute
+
+[Timer]
+OnBootSec=60sec
+OnUnitActiveSec=60sec
+Unit=Test_Process.service
+
+[Install]
+WantedBy=timers.target
+

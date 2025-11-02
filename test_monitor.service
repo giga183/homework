@@ -1,0 +1,11 @@
+[Unit]
+Description=test monitoring service
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/test_service.sh
+User=root 
+
+[Install]
+WantedBy=multi-user.target
